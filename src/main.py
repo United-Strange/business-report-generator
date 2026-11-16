@@ -6,5 +6,4 @@ workbook = load_sales_file("data/input/sales.xlsx")
 
 selected_sheet = sheet_selector(workbook)
 
-rows = sheet_reader(selected_sheet)
-
+headers, data_rows = sheet_reader(selected_sheet)
